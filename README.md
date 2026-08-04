@@ -38,6 +38,28 @@ As IAs me permitem navegar com facilidade e agilidade por qualquer stack:
 
 ---
 
+---
+
+## 🏆 Meus Projetos & SaaS Ativos
+
+Aqui estão as soluções prontas e escaláveis que desenvolvi, focadas em resolver dores reais de mercado através de arquitetura eficiente e Inteligência Artificial:
+
+### ⚡ Flash On Delivery — *Gestão Inteligente para Restaurantes*
+*   **O que faz:** Ecossistema completo para o setor de alimentação, unificando controle financeiro, organizador dinâmico de comandas e integrações robustas com a API do iFood.
+*   **Stack Utilizada:** PHP, SQL, HTML5 com foco em UX Design, otimizado via Claude 3.5 Sonnet e GitHub Copilot.
+*   **Status:** 🟢 Online e Operando.
+*   🔗 **Acessar o Produto:** [delivery.flashondelivery.online](https://flashondelivery.online)
+
+---
+
+### 📦 Tudo Hub — *ERP e Gestão para Logística Reversa*
+*   **O que faz:** Plataforma SaaS robusta para leiloeiros de logística reversa. O sistema centraliza o cadastro de produtos e lotes arrematados, controle de avarias/testes, catálogo digital de vendas, gestão completa de fornecedores, controle de funcionários e um CRM interno integrado.
+*   **Stack Utilizada:** PHP, Arquitetura SQL, XAMPP e Inteligência Artificial para automação de processos.
+*   **Status:** 🟢 Online e Operando.
+*   🔗 **Acessar o Produto:** [tudohub.com.br](https://tudohub.com.br)
+
+
+
 ### 📫 Conecte-se Comigo
 *   💼 LinkedIn: [Seu Link do LinkedIn]
 *   🌐 Portfólio / Site: [Seu Link do Site]
