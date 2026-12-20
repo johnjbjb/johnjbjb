@@ -79,7 +79,9 @@ Plataforma de gestão para leiloeiros de logística reversa, centralizando toda 
 
 ## Contato
 
-- 💻 GitHub: [@johnjbjb](https://github.com/johnjbjb)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511937085622)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/eletanoig/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/johnjbjb)
 
 ---
 
