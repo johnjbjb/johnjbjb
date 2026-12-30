@@ -75,28 +75,20 @@ Sistema de agendamento para salões de cabeleireiro e estética, com reserva gar
 
 [![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studiofeminino.jonathansantosborges2012.workers.dev/)
 
-### ⚡ Flash On Delivery — Gestão para restaurantes
+### 💈 Agendamento Online — Barbearias
 
-Sistema completo para o setor de alimentação, unificando a operação do restaurante em um só lugar.
+Sistema de agendamento para barbearias, com planos mensais, reserva garantida por sinal via Pix e painel completo para o barbeiro.
 
-- Controle financeiro
-- Organizador dinâmico de comandas
-- Integração com a API do iFood
-- Interface pensada para o uso diário da equipe (UX)
+- Serviços com foto, preço e duração: degradê, barba na navalha, combos e pigmentação
+- Clube de planos mensais para fidelizar o cliente
+- Escolha do barbeiro, do dia e do horário, com agenda em tempo real
+- Pagamento de sinal via Pix para confirmar a reserva e reduzir faltas
+- Confirmação do agendamento direto no WhatsApp da barbearia
+- Dashboard do barbeiro: agendamentos, serviços, agenda semanal, bloqueios de folga e configurações
 
-**Stack:** PHP · SQL · HTML5
+**Stack:** HTML5 · CSS · JavaScript
 
-### 📦 Tudo Hub — ERP para logística reversa
-
-Plataforma de gestão para leiloeiros de logística reversa, centralizando toda a operação.
-
-- Cadastro de produtos e lotes arrematados
-- Controle de avarias e testes
-- Catálogo digital de vendas
-- Gestão de fornecedores e funcionários
-- CRM interno integrado
-
-**Stack:** PHP · SQL
+[![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://barbearia-demo.jonathansantosborges2012.workers.dev/)
 
 ## Como eu trabalho
 
