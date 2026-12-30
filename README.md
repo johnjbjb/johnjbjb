@@ -145,6 +145,22 @@ Sistema para pet shop e banho e tosa, com agendamento por porte, pacotes mensais
 
 [![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://petshop-demo.jonathansantosborges2012.workers.dev/)
 
+### 📱 Assistência Técnica — Orçamento e reparo de celular online
+
+Sistema para assistência técnica de celulares, com orçamento por modelo e defeito, ordem de serviço e acompanhamento do aparelho.
+
+- Orçamento rápido: marca, modelo e defeito, com estimativa de valor e prazo na hora
+- Escolha da qualidade da peça — original, premium ou paralela — com a garantia de cada uma
+- Ordem de serviço com código e acompanhamento em tempo real até ficar pronto
+- Coleta e entrega do aparelho em casa, com endereço pelo CEP
+- Acessórios com estoque e dashboard com ordens, peças, serviços e configurações
+
+**Stack:** HTML5 · CSS · JavaScript
+
+<p align="center"><img src="assets/assistencia.svg" alt="Tela inicial da assistência técnica" width="300"></p>
+
+[![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://assistencia-demo.jonathansantosborges2012.workers.dev/)
+
 ## Como eu trabalho
 
 1. **Entender o problema** — mapear o processo real antes de propor tecnologia
