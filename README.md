@@ -59,7 +59,21 @@ Cardápio digital completo para restaurantes e deliverys, com pedido direto no W
 
 **Stack:** HTML5 · CSS · JavaScript
 
-[![Ver demonstração ao vivo](https://img.shields.io/badge/Ver_demonstração_ao_vivo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://cardapio-demo.jonathansantosborges2012.workers.dev/)
+[![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cardapio-demo.jonathansantosborges2012.workers.dev/)
+
+### 💇‍♀️ Agendamento Online — Salões de beleza e estética
+
+Sistema de agendamento para salões de cabeleireiro e estética, com reserva garantida por sinal via Pix e painel completo para a profissional.
+
+- Catálogo de serviços com foto, preço e duração
+- Escolha da profissional, do dia e do horário, com agenda em tempo real
+- Pagamento de sinal via Pix para confirmar a reserva e reduzir faltas
+- Confirmação do agendamento direto no WhatsApp da loja
+- Dashboard da profissional: agendamentos, serviços, agenda semanal, bloqueios de folga e configurações
+
+**Stack:** HTML5 · CSS · JavaScript
+
+[![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studiofeminino.jonathansantosborges2012.workers.dev/)
 
 ### ⚡ Flash On Delivery — Gestão para restaurantes
 
