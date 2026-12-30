@@ -161,6 +161,21 @@ Sistema para assistência técnica de celulares, com orçamento por modelo e def
 
 [![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://assistencia-demo.jonathansantosborges2012.workers.dev/)
 
+### 🧺 Técnico de Eletrodomésticos — Visita e conserto agendados online
+
+Sistema para técnico de máquina de lavar, geladeira e eletrodomésticos, com orçamento por aparelho e defeito, visita técnica agendada e acompanhamento do conserto.
+
+- Orçamento por aparelho, marca e defeito com estimativa na hora
+- Visita técnica com janela manhã/tarde e taxa abatida do conserto
+- Emergência para geladeira parada e acompanhamento pelo código
+- Dashboard: rota de visitas por bairro, ordens de serviço, peças e clientes
+
+**Stack:** HTML5 · CSS · JavaScript
+
+<p align="center"><img src="assets/eletro.svg" alt="Tela inicial do técnico de eletrodomésticos" width="300"></p>
+
+[![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tecnico-eletronico-demo.jonathansantosborges2012.workers.dev/)
+
 ## Como eu trabalho
 
 1. **Entender o problema** — mapear o processo real antes de propor tecnologia
