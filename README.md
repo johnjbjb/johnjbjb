@@ -59,6 +59,8 @@ Cardápio digital completo para restaurantes e deliverys, com pedido direto no W
 
 **Stack:** HTML5 · CSS · JavaScript
 
+<p align="center"><img src="assets/cardapio.svg" alt="Tela inicial do cardápio digital" width="300"></p>
+
 [![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cardapio-demo.jonathansantosborges2012.workers.dev/)
 
 ### 💇‍♀️ Agendamento Online — Salões de beleza e estética
@@ -72,6 +74,8 @@ Sistema de agendamento para salões de cabeleireiro e estética, com reserva gar
 - Dashboard da profissional: agendamentos, serviços, agenda semanal, bloqueios de folga e configurações
 
 **Stack:** HTML5 · CSS · JavaScript
+
+<p align="center"><img src="assets/salao.svg" alt="Tela inicial do agendamento para salões" width="300"></p>
 
 [![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studiofeminino.jonathansantosborges2012.workers.dev/)
 
@@ -88,7 +92,25 @@ Sistema de agendamento para barbearias, com planos mensais, reserva garantida po
 
 **Stack:** HTML5 · CSS · JavaScript
 
+<p align="center"><img src="assets/barbearia.svg" alt="Tela inicial do agendamento para barbearias" width="300"></p>
+
 [![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://barbearia-demo.jonathansantosborges2012.workers.dev/)
+
+### 👗 Catálogo de Loja — Loja de roupas com Pix automático
+
+Loja virtual completa para varejo de moda, com vitrine, carrinho, checkout com Pix automático e painel de gestão para a lojista.
+
+- Vitrine com categorias em bolhas de foto, busca e produtos com tamanho P/M/G/GG
+- Carrinho de compras com cálculo de frete por CEP e busca automática de endereço
+- Pagamento via Pix automático com confirmação na hora e baixa de estoque
+- Dashboard da lojista: pedidos, produtos e estoque espelho da vitrine, categorias com foto, frete e gateway de pagamento
+- Interface mobile-first, pensada para vender pelo celular
+
+**Stack:** HTML5 · CSS · JavaScript
+
+<p align="center"><img src="assets/loja.svg" alt="Tela inicial do catálogo de loja de roupas" width="300"></p>
+
+[![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://loja-demo.jonathansantosborges2012.workers.dev/)
 
 ## Como eu trabalho
 
