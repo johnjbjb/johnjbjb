@@ -112,6 +112,22 @@ Loja virtual completa para varejo de moda, com vitrine, carrinho, checkout com P
 
 [![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://loja-demo.jonathansantosborges2012.workers.dev/)
 
+### 🏍️ Oficina de Motos — Orçamento e ordem de serviço online
+
+Sistema para oficina mecânica de motos e moto peças, com orçamento pelo site, acompanhamento da moto e painel de gestão.
+
+- Serviços e peças com preço, estoque e categorias em bolhas de foto
+- Orçamento online com peças e mão de obra separados, enviado para o WhatsApp da oficina
+- Ordem de serviço com código e acompanhamento em tempo real: recebida, diagnóstico, em serviço e pronta
+- Dashboard da oficina: ordens de serviço, peças e estoque, serviços e configurações
+- Interface mobile-first, pensada para o cliente e para o motoboy
+
+**Stack:** HTML5 · CSS · JavaScript
+
+<p align="center"><img src="assets/oficina.svg" alt="Tela inicial da oficina de motos" width="300"></p>
+
+[![Visitar](https://img.shields.io/badge/Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://oficina-demo.jonathansantosborges2012.workers.dev/)
+
 ## Como eu trabalho
 
 1. **Entender o problema** — mapear o processo real antes de propor tecnologia
