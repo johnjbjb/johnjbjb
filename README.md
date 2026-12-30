@@ -47,6 +47,20 @@ Isso me permite navegar por diferentes stacks com agilidade, escolhendo sempre a
 
 ## Projetos em destaque
 
+### 🍕 Cardápio Digital — Pedidos pelo WhatsApp para delivery
+
+Cardápio digital completo para restaurantes e deliverys, com pedido direto no WhatsApp e painel de gestão para o lojista.
+
+- Catálogo com fotos, busca e categorias
+- Sacola de pedidos com taxa de entrega e formas de pagamento
+- Pedido montado automaticamente e enviado para o WhatsApp da loja
+- Dashboard do lojista: vendas, pedidos em tempo real, controle de itens e configurações da loja
+- Interface mobile-first, pensada para o cliente pedir em segundos
+
+**Stack:** HTML5 · CSS · JavaScript
+
+[![Ver demonstração ao vivo](https://img.shields.io/badge/Ver_demonstração_ao_vivo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://cardapio-demo.jonathansantosborges2012.workers.dev/)
+
 ### ⚡ Flash On Delivery — Gestão para restaurantes
 
 Sistema completo para o setor de alimentação, unificando a operação do restaurante em um só lugar.
